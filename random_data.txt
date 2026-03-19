@@ -1,0 +1,10 @@
+alpha 42 delta
+bravo 17 echo
+charlie 93 foxtrot
+delta 58 golf
+echo 31 hotel
+foxtrot 76 india
+golf 84 juliet
+hotel 25 kilo
+india 69 lima
+juliet 12 mike
